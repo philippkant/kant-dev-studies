@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link the study you quote."
+type: dataset
+title: "kant.dev studies: AI crawler blocking, AI visibility, and agent readiness of websites"
+authors:
+  - family-names: Kant
+    given-names: Philipp
+    website: "https://kant.dev"
+date-released: "2026-12-07"
+url: "https://kant.dev"
+repository-code: "https://github.com/philippkant/kant-dev-studies"
+license: CC-BY-4.0
+keywords:
+  - ai-crawlers
+  - robots-txt
+  - llms-txt
+  - ai-visibility
+  - ai-agents
+  - web-accessibility
+  - schema-org
+preferred-citation:
+  type: data
+  title: "kant.dev studies: AI crawler blocking, AI visibility, and agent readiness of websites"
+  authors:
+    - family-names: Kant
+      given-names: Philipp
+  year: 2026
+  publisher:
+    name: kant.dev
+  url: "https://kant.dev"
+  repository-code: "https://github.com/philippkant/kant-dev-studies"
+  license: CC-BY-4.0
